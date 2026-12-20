@@ -22,3 +22,34 @@ widget_order = [ "desktop-widget-0000000000000001" ]
         background = false
         clock_style = "digital"
         shadow = true
+
+
+
+
+[widget.active_window]
+display = "icon_only"
+icon_size = 22
+min_length = 0
+
+[widget.clipboard]
+enabled = true
+
+[widget.clock.actions]
+left = "panel-toggle control-center"
+right = "panel-toggle control-center calendar"
+
+[widget.media]
+hide_album_art = true
+hide_artist = true
+show_progress = true
+title_scroll = "while_playing"
+
+[widget.network]
+show_label = false
+
+[widget.taskbar]
+show_all_outputs = true
+
+
+[widget.volume]
+show_label = false

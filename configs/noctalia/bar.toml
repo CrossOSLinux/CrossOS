@@ -12,16 +12,5 @@ order = [ "Top" ]
 	radius = 5
 	widget_spacing = 12
 	
-	end = [
-	    "media",
-	    "tray",
-	    "notifications",
-	    "clipboard",
-	    "network",
-	    "bluetooth",
-	    "volume",
-	    "brightness",
-	    "battery",
-	    "session"
-	]
-	
+	end = [ "media", "notifications", "clipboard", "network", "bluetooth", "volume", "battery", "session" ]
+	start = [ "launcher", "wallpaper", "workspaces", "active_window" ]	
