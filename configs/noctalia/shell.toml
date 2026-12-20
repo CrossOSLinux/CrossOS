@@ -1,11 +1,15 @@
 [shell]
 
 font_family = "JetBrainsMono Nerd Font"
+password_style = "random"
 
-settings_window_translucent = true
+settings_window_translucent = false
 
     [shell.window_switcher]
     style = "icons"
 
 	[shell.panel]
 	wallpaper_placement = "floating"
+
+    session_placement = "floating"
+    session_position = "center"
