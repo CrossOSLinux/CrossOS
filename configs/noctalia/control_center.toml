@@ -1,0 +1,27 @@
+[control_center]
+sidebar_section = "none"
+
+    [[control_center.shortcuts]]
+    type = "wifi"
+
+    [[control_center.shortcuts]]
+    type = "bluetooth"
+
+    [[control_center.shortcuts]]
+    type = "caffeine"
+
+    [[control_center.shortcuts]]
+    type = "notification"
+
+    [[control_center.shortcuts]]
+    type = "power_profile"
+
+    [[control_center.shortcuts]]
+    type = "clipboard"
+
+[shell.panel]
+control_center_placement = "floating"
+control_center_position = "center"
+
+[control_center.media]
+show_visualizer = false
