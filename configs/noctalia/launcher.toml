@@ -1,3 +1,9 @@
 [shell.launcher]
-categories = false
 compact = true
+categories = true
+category_icons_only = true
+default_view = "pinned"
+layout = "simple"
+search_position = "top"
+show_navigation_labels = false
+width = 600
