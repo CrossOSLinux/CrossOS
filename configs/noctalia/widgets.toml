@@ -1,0 +1,24 @@
+[desktop_widgets]
+schema_version = 2
+widget_order = [ "desktop-widget-0000000000000001" ]
+
+    [desktop_widgets.grid]
+    cell_size = 8
+    major_interval = 4
+    visible = false
+
+    [desktop_widgets.widget.desktop-widget-0000000000000001]
+    box_height = 67.83203125
+    box_width = 242.3984375
+    cx = 680.0
+    cy = 158.083984375
+    output = "HDMI-A-1"
+    placement_height = 768.0
+    placement_width = 1360.0
+    rotation = 0.0
+    type = "clock"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
+        background = false
+        clock_style = "digital"
+        shadow = true

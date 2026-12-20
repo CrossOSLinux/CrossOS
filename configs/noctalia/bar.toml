@@ -1,0 +1,10 @@
+[bar]
+order = [ "Top" ]
+
+	[bar.Top]
+	layer = "overlay"
+	margin_ends = 10
+	radius = 0
+	reserve_space = false
+	smart_auto_hide = true
+
