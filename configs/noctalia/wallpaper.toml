@@ -1,6 +1,7 @@
 [wallpaper]
 directory = "/usr/share/backgrounds"
 fill_mode = "center"
+transition_on_startup = true
 
     [wallpaper.default]
     path = "/usr/share/backgrounds/crossos/clouds-3.jpg"
@@ -10,3 +11,5 @@ fill_mode = "center"
 
     [wallpaper.monitors.HDMI-A-1]
     path = "/usr/share/backgrounds/crossos/clouds-3.jpg"
+
+
