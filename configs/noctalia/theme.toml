@@ -1,9 +1,9 @@
 
 [theme]
-builtin = "Catppuccin"
-community_palette = "Catppuccin Mocha Blue"
 mode = "dark"
-wallpaper_scheme = "m3-content"
+source = "wallpaper"
+wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
     builtin_ids = [ "btop", "foot", "gtk3", "gtk4", "luciole", "qt" ]
+
