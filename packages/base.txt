@@ -15,3 +15,4 @@ gtk-update-icon-cache
 greetd
 networkmanager
 unzip
+ttf-jetbrains-mono-nerd
