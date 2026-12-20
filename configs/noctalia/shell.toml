@@ -1,3 +1,11 @@
 [shell]
 
 font_family = "JetBrainsMono Nerd Font"
+
+settings_window_translucent = true
+
+    [shell.window_switcher]
+    style = "icons"
+
+	[shell.panel]
+	wallpaper_placement = "floating"
