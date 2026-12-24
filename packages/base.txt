@@ -16,3 +16,4 @@ greetd
 networkmanager
 unzip
 ttf-jetbrains-mono-nerd
+chrony
