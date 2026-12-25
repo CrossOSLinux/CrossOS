@@ -1,0 +1,10 @@
+
+[theme]
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-tonal-spot"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "foot", "gtk3", "gtk4", "luciole", "qt" ]
+    community_ids = [ "lazygit", "yazi" ]
+

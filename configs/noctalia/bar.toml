@@ -1,0 +1,16 @@
+[bar]
+order = [ "Top" ]
+
+	[bar.Top]
+	layer = "overlay"
+	reserve_space = false
+	smart_auto_hide = true
+	contact_shadow = true
+	font_family = "JetBrainsMono NF Medium"
+	font_weight = 300
+	margin_ends = "10%"
+	radius = 5
+	widget_spacing = 12
+	
+	end = [ "media", "notifications", "clipboard", "network", "bluetooth", "volume", "battery", "session" ]
+	start = [ "launcher", "workspaces" ]

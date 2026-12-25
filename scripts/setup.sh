@@ -41,6 +41,13 @@ sudo mkdir -p /usr/share/backgrounds/crossos
 sudo cp assets/wallpapers/* /usr/share/backgrounds/crossos/
 
 
+# Tiem manager
+sudo systemctl disable --now systemd-timesyncd
+sudo systemctl enable --now chronyd
+sudo chronyc makestep
+
+
+
 echo "--- Setup Complete ---"
 echo ""
 echo " Have fun <_> "

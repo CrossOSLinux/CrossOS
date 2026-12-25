@@ -1,0 +1,5 @@
+[calendar]
+
+[control_center.calendar]
+show_events_card = false
+hide_past_events = true

@@ -1,5 +1,18 @@
-[theme]
-mode = "dark"
 
-[bar.default]
-position = "top"
+
+
+[location]
+auto_locate = true
+
+[widget.clipboard]
+enabled = false
+
+[widget.control-center]
+capsule_fill = "on_primary"
+glyph = "crosshair"
+
+[widget.media]
+hide_when_no_media = true
+
+[widget.tray]
+hide_passive = false
