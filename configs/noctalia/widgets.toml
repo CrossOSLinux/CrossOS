@@ -34,9 +34,13 @@ min_length = 0
 [widget.clipboard]
 enabled = true
 
-[widget.clock.actions]
-left = "panel-toggle control-center"
-right = "panel-toggle control-center calendar"
+[widget.clock]
+font_scale = 1.25
+
+	[widget.clock.actions]
+	left = "panel-toggle control-center"
+	right = "panel-toggle control-center calendar"
+
 
 [widget.media]
 hide_album_art = true
@@ -53,3 +57,7 @@ show_all_outputs = true
 
 [widget.volume]
 show_label = false
+
+
+[widget.launcher]
+glyph = "apps"
