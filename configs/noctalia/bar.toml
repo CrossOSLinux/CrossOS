@@ -13,4 +13,4 @@ order = [ "Top" ]
 	widget_spacing = 12
 	
 	end = [ "media", "notifications", "clipboard", "network", "bluetooth", "volume", "battery", "session" ]
-	start = [ "launcher", "workspaces", "active_window" ]
+	start = [ "launcher", "workspaces" ]
